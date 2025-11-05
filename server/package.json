@@ -1,0 +1,17 @@
+{
+  "name": "live-clean-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "dev": "PORT=5001 nodemon index.mjs",
+    "start": "PORT=5001 node index.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
